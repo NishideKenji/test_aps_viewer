@@ -2,7 +2,7 @@
   "name": "yourapp-dev-db",
   "dockerComposeFile": ["docker-compose.yml"],
   "service": "dev",
-  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "workspaceFolder": "/workspace",
   "shutdownAction": "stopCompose",
 
   "forwardPorts": [5432],

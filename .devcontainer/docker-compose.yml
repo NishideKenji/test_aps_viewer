@@ -1,10 +1,10 @@
 services:
   # VS Code が入るための薄いコンテナ（これを起動する = compose全体が起動する）
   dev:
-    image: mcr.microsoft.com/devcontainers/base:ubuntu
+    image: mcr.microsoft.com/devcontainers/typescript-node:1-20-bullseye
     command: sleep infinity
     volumes:
-      - ..:/workspaces:cached
+      - ..:/workspace:cached
     depends_on:
       db:
         condition: service_healthy
